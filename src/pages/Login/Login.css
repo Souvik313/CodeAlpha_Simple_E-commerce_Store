@@ -1,0 +1,131 @@
+/* ---------- Page Layout ---------- */
+.login-page {
+  min-height: 100vh;
+  width: 100%;
+  background: linear-gradient(135deg, #4e54c8, #8f94fb);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+  font-family: "Poppins", sans-serif;
+}
+
+.error-text{
+  color: red;
+  font-size: 16px;
+}
+
+
+/* ---------- Container ---------- */
+.login-container {
+  width: 380px;
+  background: rgba(255, 255, 255, 0.15);
+  padding: 35px 30px;
+  border-radius: 18px;
+  backdrop-filter: blur(12px);
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+  animation: fadeIn 0.6s ease-in-out;
+  color: white;
+  text-align: center;
+}
+
+
+/* ---------- Title ---------- */
+.login-title {
+  margin-bottom: 25px;
+  font-size: 28px;
+  font-weight: 600;
+}
+
+
+/* ---------- Form ---------- */
+.login-form {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+}
+
+
+/* ---------- Inputs ---------- */
+.login-input {
+  padding: 12px 15px;
+  margin-bottom: 18px;
+  border: none;
+  border-radius: 10px;
+  font-size: 15px;
+  outline: none;
+  transition: 0.3s;
+}
+
+.login-input:focus {
+  background: rgba(255, 255, 255, 0.8);
+  transform: scale(1.03);
+}
+
+
+/* ---------- Button ---------- */
+.login-btn {
+  padding: 12px;
+  border: none;
+  border-radius: 10px;
+  background: #ffffff;
+  color: #4e54c8;
+  font-size: 17px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.login-btn:hover {
+  transform: translateY(-2px);
+  background: #f2f2f2;
+}
+
+.login-btn:active {
+  transform: translateY(1px);
+}
+
+
+/* ---------- Extra Text ---------- */
+.login-extra {
+  margin-top: 18px;
+  font-size: 14px;
+  color: white;
+}
+
+.login-extra a {
+  color: #fff;
+  font-weight: 600;
+  text-decoration: underline;
+  transition: 0.3s;
+}
+
+.login-extra a:hover {
+  opacity: 0.75;
+}
+
+
+/* ---------- Fade Animation ---------- */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: scale(0.96);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+
+/* ---------- Mobile Responsive ---------- */
+@media (max-width: 480px) {
+  .login-container {
+    width: 100%;
+    padding: 28px 20px;
+  }
+
+  .login-title {
+    font-size: 24px;
+  }
+}

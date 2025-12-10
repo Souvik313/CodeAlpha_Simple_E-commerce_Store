@@ -1,0 +1,81 @@
+/* --- Page Layout --- */
+.profile-page {
+  width: 100%;
+  min-height: 100vh;
+  background: #f5f7fa;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding-top: 70px;
+  padding-left: 20px;
+  padding-right: 20px;
+}
+
+/* Title */
+.profile-page h2 {
+  font-size: 2rem;
+  margin-bottom: 25px;
+  color: #333;
+  font-weight: 600;
+}
+
+/* --- Profile Card --- */
+.profile-card {
+  width: 380px;
+  background: #fff;
+  padding: 25px 28px;
+  border-radius: 12px;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.08);
+  font-size: 1rem;
+}
+
+.profile-card p {
+  margin: 12px 0;
+  font-size: 1rem;
+  color: #444;
+}
+
+.profile-card strong {
+  color: #111;
+}
+
+/* --- Logout Button Wrapper --- */
+.logout-button {
+  margin-top: 25px;
+}
+
+/* --- Logout Button --- */
+.logout-button button {
+  background: #dc2626;
+  border: none;
+  padding: 12px 26px;
+  border-radius: 8px;
+  color: white;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: 0.25s ease-in-out;
+}
+
+.logout-button button:hover {
+  background: #b91c1c;
+}
+
+.view-orders {
+  margin-top: 20px;
+  background: #2563eb; /* nice blue */
+  color: white;
+  padding: 12px 26px;
+  border-radius: 8px;
+  font-size: 1rem;
+  font-weight: 500;
+  cursor: pointer;
+  width: fit-content;
+  transition: 0.25s ease-in-out;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.12);
+}
+
+.view-orders:hover {
+  background: #1e4fd1;
+  transform: translateY(-1px);
+}
+
