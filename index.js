@@ -9,7 +9,6 @@ import orderRouter from './routes/order.route.js'
 import connectToDatabase from './database/mongodb.js';
 import {authorize} from './middleware/auth.middleware.js';
 import cors from 'cors';
-import cookieParser from 'cookie-parser';
 import path from 'path';
 
 const app = express();
@@ -44,4 +43,5 @@ app.listen(PORT, async () =>{
 });
 
 export default app;
+
 
